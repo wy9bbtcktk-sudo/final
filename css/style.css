@@ -11,7 +11,7 @@
 html {
     width: 100%;
     min-height: 100%;
-    overflow-x: hidden;
+    overflow-x: visible;
     overflow-y: auto;
 }
 
@@ -529,7 +529,7 @@ a {
     border: 1.5px solid #ffffff;
     border-radius: 16px;
 
-    overflow: hidden;
+    overflow: visible;
 
     background-color: #A171FF;
 }
@@ -584,7 +584,7 @@ a {
 
     padding: 95px 0 80px;
 
-    /* overflow를 숨기지 않아 페이지 높이가 자연스럽게 유지되도록 설정 */
+
 }
 
 
@@ -745,7 +745,7 @@ a {
 html,
 body {
     max-width: 100%;
-    overflow-x: hidden;
+    overflow-x: visible;
 }
 
 body {
