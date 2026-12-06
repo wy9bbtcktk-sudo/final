@@ -582,3 +582,370 @@ a {
     background-color: #D8C5FF;
     background-color: #2D008E;
 }
+
+/* =========================
+   시간의 명언 페이지
+========================= */
+
+.time-quote {
+    width: 100%;
+    height: 878px;
+
+    position: relative;
+    overflow: hidden;
+
+    padding-top: 95px;
+
+    /* [직접 입력 1] 페이지 배경 그라데이션 */
+}
+
+
+/* =========================
+   오른쪽 시계 이미지
+========================= */
+
+.clock-image {
+    position: absolute;
+
+    width: 310px;
+    height: 610px;
+
+    object-fit: cover;
+
+    right: -5px;
+    top: 215px;
+
+    z-index: 0;
+
+    /* [직접 입력 2] 시계 이미지 파일 */
+}
+
+
+/* =========================
+   상단 제목
+========================= */
+
+.time-title {
+    text-align: center;
+
+    position: relative;
+    z-index: 1;
+}
+
+
+.title-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+.title-decoration h2 {
+    font-size: 34px;
+    font-weight: normal;
+
+    /* [직접 입력 3] 제목 글자색 */
+}
+
+
+.title-decoration span {
+    font-size: 30px;
+
+    /* [직접 입력 4] 별 장식 색상 */
+}
+
+
+.title-line {
+    width: 136px;
+    height: 1px;
+
+    /* [직접 입력 5] 제목 양쪽 선 색상 */
+}
+
+
+.time-title p {
+    font-size: 14px;
+
+    margin-top: 23px;
+
+    /* [직접 입력 6] 설명 글자색 */
+}
+
+
+/* =========================
+   명언 전체 영역
+========================= */
+
+.time-content {
+    width: 1060px;
+
+    display: flex;
+
+    margin-top: 130px;
+    margin-left: 40px;
+
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================
+   명언 카드
+========================= */
+
+.time-card {
+    width: 350px;
+    height: 440px;
+
+    padding: 0 25px;
+
+    text-align: center;
+
+    border-right: 2px solid;
+
+    /* [직접 입력 7] 세로 구분선 색상 */
+}
+
+
+/* 마지막 카드 선 제거 */
+
+.time-card:last-child {
+    border-right: none;
+}
+
+
+/* 명언 제목 */
+
+.time-card h3 {
+    height: 95px;
+
+    font-size: 21px;
+    font-weight: normal;
+
+    line-height: 1.8;
+
+    /* [직접 입력 8] 명언 글자색 */
+}
+
+
+/* 모래시계 */
+
+.hourglass {
+    font-size: 65px;
+
+    height: 115px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* [직접 입력 9] 모래시계 색상 */
+}
+
+
+/* 설명 */
+
+.time-card .description {
+    font-size: 13px;
+    line-height: 1.8;
+
+    text-align: left;
+
+    /* [직접 입력 10] 설명 글자색 */
+}
+
+
+/* 출처 */
+
+.time-card .source {
+    font-size: 12px;
+
+    margin-top: 18px;
+
+    /* [직접 입력 11] 출처 글자색 */
+}
+
+/* =========================
+   시간의 명언 페이지
+========================= */
+
+.time-quote {
+    width: 100%;
+    height: 878px;
+
+    position: relative;
+    overflow: hidden;
+
+    padding-top: 95px;
+
+}
+
+
+/* =========================
+   오른쪽 시계 이미지
+========================= */
+
+.clock-image {
+    position: absolute;
+
+    width: 310px;
+    height: 610px;
+
+    object-fit: cover;
+
+    right: -5px;
+    top: 215px;
+
+    z-index: 0;
+
+    background-image: url("Firefly_보라색 계열의 톤으로 색감 변경하기.png");
+}
+
+
+/* =========================
+   상단 제목
+========================= */
+
+.time-title {
+    text-align: center;
+
+    position: relative;
+    z-index: 1;
+}
+
+
+.title-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+.title-decoration h2 {
+    font-size: 34px;
+    font-weight: normal;
+
+    color: #fff;
+}
+
+
+.title-decoration span {
+    font-size: 30px;
+
+    color: #fff;
+}
+
+
+.title-line {
+    width: 136px;
+    height: 1px;
+
+    background-color: #fff;
+}
+
+
+.time-title p {
+    font-size: 14px;
+
+    margin-top: 23px;
+
+    color: #fff;
+}
+
+
+/* =========================
+   명언 전체 영역
+========================= */
+
+.time-content {
+    width: 1060px;
+
+    display: flex;
+
+    margin-top: 130px;
+    margin-left: 40px;
+
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================
+   명언 카드
+========================= */
+
+.time-card {
+    width: 350px;
+    height: 440px;
+
+    padding: 0 25px;
+
+    text-align: center;
+
+    border-right: 2px solid;
+
+    background-color: #fff;
+}
+
+
+/* 마지막 카드 선 제거 */
+
+.time-card:last-child {
+    border-right: none;
+}
+
+
+/* 명언 제목 */
+
+.time-card h3 {
+    height: 95px;
+
+    font-size: 21px;
+    font-weight: normal;
+
+    line-height: 1.8;
+
+    color: #fff
+}
+
+
+/* 모래시계 */
+
+.hourglass {
+    font-size: 65px;
+
+    height: 115px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #fff;
+}
+
+
+/* 설명 */
+
+.time-card .description {
+    font-size: 13px;
+    line-height: 1.8;
+
+    text-align: left;
+
+    color: #fff;
+}
+
+
+/* 출처 */
+
+.time-card .source {
+    font-size: 12px;
+
+    margin-top: 18px;
+
+    color: #fff;
+}
