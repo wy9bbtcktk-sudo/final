@@ -1,3 +1,7 @@
+/* =========================
+   기본 설정
+========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -25,12 +29,15 @@ body {
             rgba(115, 66, 167, 1) 100%);
 }
 
-
 a {
     text-decoration: none;
     color: inherit;
 }
 
+
+/* =========================
+   헤더
+========================= */
 
 .header {
     width: 100%;
@@ -41,10 +48,7 @@ a {
     justify-content: space-between;
 
     padding: 0 46px;
-
     position: relative;
-
-
 }
 
 
@@ -56,8 +60,8 @@ a {
     gap: 8px;
 
     padding: 9px 17px;
-
     border-radius: 30px;
+
     font-size: 19px;
 
     background-color: #A171FF;
@@ -103,7 +107,6 @@ a {
     gap: 35px;
 
     font-size: 21px;
-
     color: #ffffff;
 }
 
@@ -119,15 +122,15 @@ a {
 .menu-icon span {
     width: 35px;
     height: 2px;
-    display: block;
 
+    display: block;
     background-color: #ffffff;
 }
 
 
-/* =====================
+/* =========================
    메인 화면
-===================== */
+========================= */
 
 .main {
     width: 100%;
@@ -144,9 +147,7 @@ a {
 }
 
 
-/* =====================
-   왼쪽 텍스트
-===================== */
+/* 왼쪽 텍스트 */
 
 .main-text {
     position: absolute;
@@ -175,9 +176,7 @@ a {
 }
 
 
-/* =====================
-   오른쪽 숫자 메뉴
-===================== */
+/* 오른쪽 숫자 메뉴 */
 
 .number-menu {
     position: absolute;
@@ -193,9 +192,6 @@ a {
 
     gap: 23px;
 }
-
-
-/* 숫자 원형 버튼 */
 
 .number {
     width: 63px;
@@ -213,8 +209,9 @@ a {
     z-index: 2;
 
     background-color: #A171FF;
-    color: #000;
+    color: #000000;
 }
+
 
 /* =========================
    궤도 소개 페이지
@@ -223,16 +220,16 @@ a {
 .profile {
     width: 100%;
     min-height: 100vh;
+    height: auto;
 
     padding: 55px 40px 60px;
 
     position: relative;
+    overflow: visible;
 }
 
 
-/* =========================
-   제목과 기본 정보
-========================= */
+/* 제목과 기본 정보 */
 
 .profile-title {
     text-align: center;
@@ -242,9 +239,8 @@ a {
     font-size: 34px;
     font-weight: normal;
 
-    color: #ffffff
+    color: #ffffff;
 }
-
 
 .profile-info {
     display: flex;
@@ -256,17 +252,16 @@ a {
 
 .profile-info p {
     font-size: 20px;
-
-    color: #ffffff
+    color: #ffffff;
 }
 
 
-/* =========================
-   전체 콘텐츠 배치
-========================= */
+/* 전체 콘텐츠 배치 */
 
 .profile-content {
     width: 1120px;
+    max-width: 100%;
+
     margin: 65px auto 0;
 
     display: flex;
@@ -275,9 +270,7 @@ a {
 }
 
 
-/* =========================
-   왼쪽 인물 이미지
-========================= */
+/* 왼쪽 인물 이미지 */
 
 .profile-image {
     width: 500px;
@@ -288,6 +281,8 @@ a {
     display: flex;
     justify-content: center;
     align-items: center;
+
+    flex-shrink: 0;
 }
 
 
@@ -301,6 +296,7 @@ a {
 
     position: absolute;
     top: 100px;
+
     background-color: #6B00E5;
 }
 
@@ -318,9 +314,7 @@ a {
 }
 
 
-/* =========================
-   궤도 장식 선
-========================= */
+/* 궤도 장식 선 */
 
 .orbit {
     position: absolute;
@@ -328,7 +322,7 @@ a {
     width: 480px;
     height: 150px;
 
-    border: 2px solid white;
+    border: 2px solid #ffffff;
     border-radius: 50%;
 }
 
@@ -345,9 +339,7 @@ a {
 }
 
 
-/* =========================
-   오른쪽 소개 카드
-========================= */
+/* 오른쪽 소개 카드 */
 
 .profile-right {
     width: 660px;
@@ -355,8 +347,9 @@ a {
     display: flex;
     flex-direction: column;
     gap: 35px;
-}
 
+    flex-shrink: 0;
+}
 
 .profile-card {
     width: 100%;
@@ -367,9 +360,8 @@ a {
     border-radius: 22px;
 
     background-color: #D8C5FF;
-    color: #000;
+    color: #000000;
 }
-
 
 .profile-card h3 {
     font-size: 14px;
@@ -380,18 +372,15 @@ a {
     color: #6B00E5;
 }
 
-
 .profile-card p {
     font-size: 12px;
     line-height: 1.7;
 
-    color: #000;
+    color: #000000;
 }
 
 
-/* =========================
-   SNS 버튼
-========================= */
+/* SNS 버튼 */
 
 .sns-menu {
     display: flex;
@@ -400,7 +389,6 @@ a {
     margin-top: 20px;
     padding: 0 42px;
 }
-
 
 .sns-menu a {
     width: 175px;
@@ -418,25 +406,28 @@ a {
     color: #6B00E5;
 }
 
+
 /* =========================
-   명언 콘텐츠 페이지
+   인간의 명언 페이지
 ========================= */
 
 .saying {
-    width: 100%;
-    height: 852px;
+    display: block;
+    visibility: visible;
+    opacity: 1;
 
-    padding-top: 102px;
+    width: 100%;
+    min-height: 852px;
+    height: auto;
+
+    padding: 102px 0 80px;
 
     position: relative;
-
-
+    overflow: visible;
 }
 
 
-/* =========================
-   상단 제목 배너
-========================= */
+/* 상단 제목 배너 */
 
 .saying-banner {
     width: 80%;
@@ -450,10 +441,11 @@ a {
 
     border-radius: 16px;
 
-    background-image: url("../images/-39 복사본.jpg");
+    background-image: url("../images/-39 복사본.jpg");
 
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
 }
 
 .saying-banner h2 {
@@ -464,12 +456,11 @@ a {
 }
 
 
-/* =========================
-   콘텐츠 전체 영역
-========================= */
+/* 콘텐츠 전체 영역 */
 
 .saying-content {
     width: 904px;
+    max-width: 95%;
 
     margin: 91px auto 0;
 
@@ -478,15 +469,15 @@ a {
 }
 
 
-/* =========================
-   왼쪽 카테고리
-========================= */
+/* 왼쪽 카테고리 */
 
 .saying-title {
     width: 130px;
     height: 120px;
 
-    border-left: 2px solid;
+    flex-shrink: 0;
+
+    border-left: 2px solid #ffffff;
 
     padding-left: 10px;
 }
@@ -497,14 +488,14 @@ a {
 
     margin-bottom: 20px;
 
-    color: #fff;
+    color: #ffffff;
 }
 
 .saying-title p {
     font-size: 9px;
     line-height: 1.6;
 
-    color: #fff;
+    color: #ffffff;
 }
 
 .saying-title span {
@@ -513,26 +504,25 @@ a {
 
     margin-top: 27px;
 
-    background-color: #fff;
+    background-color: transparent;
+    color: #ffffff;
 }
 
 
-/* =========================
-   오른쪽 카드 영역
-========================= */
+/* 오른쪽 카드 영역 */
 
 .saying-list {
     width: 723px;
 
     display: grid;
-    grid-template-columns: 340px 340px;
+    grid-template-columns: repeat(2, 340px);
 
     column-gap: 43px;
     row-gap: 56px;
 }
 
 
-/* 카드 */
+/* 명언 카드 */
 
 .saying-card {
     width: 340px;
@@ -540,9 +530,9 @@ a {
 
     position: relative;
 
-    border: 1.5px solid;
-
+    border: 1.5px solid #ffffff;
     border-radius: 16px;
+
     overflow: hidden;
 
     background-color: #A171FF;
@@ -556,7 +546,6 @@ a {
     height: 100%;
 
     object-fit: cover;
-
     display: block;
 }
 
@@ -579,9 +568,10 @@ a {
 
     font-size: 17px;
 
-    background-color: #D8C5FF;
     background-color: #2D008E;
+    color: #ffffff;
 }
+
 
 /* =========================
    시간의 명언 페이지
@@ -589,20 +579,17 @@ a {
 
 .time-quote {
     width: 100%;
-    height: 878px;
+    min-height: 878px;
+    height: auto;
 
     position: relative;
     overflow: hidden;
 
-    padding-top: 95px;
-
-    /* [직접 입력 1] 페이지 배경 그라데이션 */
+    padding: 95px 0 80px;
 }
 
 
-/* =========================
-   오른쪽 시계 이미지
-========================= */
+/* 오른쪽 시계 이미지 */
 
 .clock-image {
     position: absolute;
@@ -617,13 +604,11 @@ a {
 
     z-index: 0;
 
-    /* [직접 입력 2] 시계 이미지 파일 */
+    /* 직접 입력: 시계 이미지 파일은 HTML의 img src에 넣어주세요. */
 }
 
 
-/* =========================
-   상단 제목
-========================= */
+/* 상단 제목 */
 
 .time-title {
     text-align: center;
@@ -631,7 +616,6 @@ a {
     position: relative;
     z-index: 1;
 }
-
 
 .title-decoration {
     display: flex;
@@ -641,75 +625,64 @@ a {
     gap: 20px;
 }
 
-
 .title-decoration h2 {
     font-size: 34px;
     font-weight: normal;
 
-    /* [직접 입력 3] 제목 글자색 */
+    color: #ffffff;
 }
-
 
 .title-decoration span {
     font-size: 30px;
 
-    /* [직접 입력 4] 별 장식 색상 */
+    color: #ffffff;
 }
-
 
 .title-line {
     width: 136px;
     height: 1px;
 
-    /* [직접 입력 5] 제목 양쪽 선 색상 */
+    background-color: #ffffff;
 }
-
 
 .time-title p {
     font-size: 14px;
 
     margin-top: 23px;
 
-    /* [직접 입력 6] 설명 글자색 */
+    color: #ffffff;
 }
 
 
-/* =========================
-   명언 전체 영역
-========================= */
+/* 명언 전체 영역 */
 
 .time-content {
     width: 1060px;
+    max-width: calc(100% - 80px);
 
     display: flex;
 
-    margin-top: 130px;
-    margin-left: 40px;
+    margin: 130px 0 0 40px;
 
     position: relative;
     z-index: 1;
 }
 
 
-/* =========================
-   명언 카드
-========================= */
+/* 명언 카드 */
 
 .time-card {
     width: 350px;
-    height: 440px;
+    min-height: 440px;
 
-    padding: 0 25px;
+    padding: 25px;
 
     text-align: center;
 
-    border-right: 2px solid;
+    border-right: 2px solid #D8C5FF;
 
-    /* [직접 입력 7] 세로 구분선 색상 */
+    background-color: rgba(107, 0, 229, 0.35);
 }
-
-
-/* 마지막 카드 선 제거 */
 
 .time-card:last-child {
     border-right: none;
@@ -719,14 +692,14 @@ a {
 /* 명언 제목 */
 
 .time-card h3 {
-    height: 95px;
+    min-height: 95px;
 
     font-size: 21px;
     font-weight: normal;
 
     line-height: 1.8;
 
-    /* [직접 입력 8] 명언 글자색 */
+    color: #ffffff;
 }
 
 
@@ -741,7 +714,7 @@ a {
     justify-content: center;
     align-items: center;
 
-    /* [직접 입력 9] 모래시계 색상 */
+    color: #D8C5FF;
 }
 
 
@@ -753,7 +726,7 @@ a {
 
     text-align: left;
 
-    /* [직접 입력 10] 설명 글자색 */
+    color: #ffffff;
 }
 
 
@@ -764,188 +737,5 @@ a {
 
     margin-top: 18px;
 
-    /* [직접 입력 11] 출처 글자색 */
-}
-
-/* =========================
-   시간의 명언 페이지
-========================= */
-
-.time-quote {
-    width: 100%;
-    height: 878px;
-
-    position: relative;
-    overflow: hidden;
-
-    padding-top: 95px;
-
-}
-
-
-/* =========================
-   오른쪽 시계 이미지
-========================= */
-
-.clock-image {
-    position: absolute;
-
-    width: 310px;
-    height: 610px;
-
-    object-fit: cover;
-
-    right: -5px;
-    top: 215px;
-
-    z-index: 0;
-
-    background-image: url("Firefly_보라색 계열의 톤으로 색감 변경하기.png");
-}
-
-
-/* =========================
-   상단 제목
-========================= */
-
-.time-title {
-    text-align: center;
-
-    position: relative;
-    z-index: 1;
-}
-
-
-.title-decoration {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    gap: 20px;
-}
-
-
-.title-decoration h2 {
-    font-size: 34px;
-    font-weight: normal;
-
-    color: #fff;
-}
-
-
-.title-decoration span {
-    font-size: 30px;
-
-    color: #fff;
-}
-
-
-.title-line {
-    width: 136px;
-    height: 1px;
-
-    background-color: #fff;
-}
-
-
-.time-title p {
-    font-size: 14px;
-
-    margin-top: 23px;
-
-    color: #fff;
-}
-
-
-/* =========================
-   명언 전체 영역
-========================= */
-
-.time-content {
-    width: 1060px;
-
-    display: flex;
-
-    margin-top: 130px;
-    margin-left: 40px;
-
-    position: relative;
-    z-index: 1;
-}
-
-
-/* =========================
-   명언 카드
-========================= */
-
-.time-card {
-    width: 350px;
-    height: 440px;
-
-    padding: 0 25px;
-
-    text-align: center;
-
-    border-right: 2px solid;
-
-    background-color: #fff;
-}
-
-
-/* 마지막 카드 선 제거 */
-
-.time-card:last-child {
-    border-right: none;
-}
-
-
-/* 명언 제목 */
-
-.time-card h3 {
-    height: 95px;
-
-    font-size: 21px;
-    font-weight: normal;
-
-    line-height: 1.8;
-
-    color: #fff
-}
-
-
-/* 모래시계 */
-
-.hourglass {
-    font-size: 65px;
-
-    height: 115px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    background-color: #fff;
-}
-
-
-/* 설명 */
-
-.time-card .description {
-    font-size: 13px;
-    line-height: 1.8;
-
-    text-align: left;
-
-    color: #fff;
-}
-
-
-/* 출처 */
-
-.time-card .source {
-    font-size: 12px;
-
-    margin-top: 18px;
-
-    color: #fff;
+    color: #D8C5FF;
 }
