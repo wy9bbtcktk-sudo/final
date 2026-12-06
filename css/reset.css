@@ -2,7 +2,12 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(115, 66, 167, 1) 100%);
+}
+
+body {
+    background: linear-gradient(90deg,
+            rgba(0, 0, 0, 1) 0%,
+            rgba(115, 66, 167, 1) 100%);
 }
 
 body {
@@ -10,6 +15,9 @@ body {
     height: 100vh;
     font-family: Arial, sans-serif;
     overflow: hidden;
+    background: linear-gradient(90deg,
+            rgba(0, 0, 0, 1) 0%,
+            rgba(115, 66, 167, 1) 100%);
 }
 
 a {
@@ -47,7 +55,7 @@ a {
     font-size: 19px;
 
     background-color: #A171FF;
-    color: ffffff;
+    color: #ffffff;
 }
 
 .home span {
@@ -107,7 +115,7 @@ a {
     height: 2px;
     display: block;
 
-    color: #ffffff;
+    background-color: #ffffff;
 }
 
 
@@ -199,4 +207,208 @@ a {
 
     background-color: #A171FF;
     color: #000;
+}
+
+/* =========================
+   궤도 소개 페이지
+========================= */
+
+.profile {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 55px 40px 60px;
+
+    position: relative;
+
+    background-color: #A171FF;
+}
+
+
+/* =========================
+   제목과 기본 정보
+========================= */
+
+.profile-title {
+    text-align: center;
+}
+
+.profile-title h2 {
+    font-size: 34px;
+    font-weight: normal;
+
+    color: #ffffff
+}
+
+
+.profile-info {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+
+    margin-top: 36px;
+}
+
+.profile-info p {
+    font-size: 20px;
+
+    color: #ffffff
+}
+
+
+/* =========================
+   전체 콘텐츠 배치
+========================= */
+
+.profile-content {
+    width: 1120px;
+    margin: 65px auto 0;
+
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+
+/* =========================
+   왼쪽 인물 이미지
+========================= */
+
+.profile-image {
+    width: 500px;
+    height: 520px;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* 보라색 원 */
+
+.purple-circle {
+    width: 410px;
+    height: 410px;
+
+    border-radius: 50%;
+
+    position: absolute;
+    top: 100px;
+    background-color: #6B00E5;
+}
+
+
+/* 인물 누끼 */
+
+.profile-image img {
+    width: 360px;
+    height: auto;
+
+    position: absolute;
+    bottom: 0;
+
+    z-index: 2;
+}
+
+
+/* =========================
+   궤도 장식 선
+========================= */
+
+.orbit {
+    position: absolute;
+
+    width: 480px;
+    height: 150px;
+
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+.orbit-one {
+    transform: rotate(-18deg);
+}
+
+.orbit-two {
+    transform: rotate(25deg);
+}
+
+.orbit-three {
+    transform: rotate(55deg);
+}
+
+
+/* =========================
+   오른쪽 소개 카드
+========================= */
+
+.profile-right {
+    width: 660px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+
+.profile-card {
+    width: 100%;
+    height: 115px;
+
+    padding: 22px 29px;
+
+    border-radius: 22px;
+
+    background-color: #D8C5FF;
+    color: #000;
+}
+
+
+.profile-card h3 {
+    font-size: 14px;
+    font-weight: normal;
+
+    margin-bottom: 14px;
+
+    color: #6B00E5;
+}
+
+
+.profile-card p {
+    font-size: 12px;
+    line-height: 1.7;
+
+    color: #000;
+}
+
+
+/* =========================
+   SNS 버튼
+========================= */
+
+.sns-menu {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 20px;
+    padding: 0 42px;
+}
+
+
+.sns-menu a {
+    width: 175px;
+    height: 46px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+
+    background-color: #D8C5FF;
+    color: #6B00E5;
 }
