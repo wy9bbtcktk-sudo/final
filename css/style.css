@@ -136,7 +136,7 @@ a {
 
     position: relative;
 
-    background-image: url("/images/전체적으로 어두운 색감의 과학적인 가로 이미지이며 사람이 319618 le3.png");
+    background-image: url("../images/전체적으로 어두운 색감의 과학적인 가로 이미지이며 사람이  319618 le3.png");
 
     background-size: cover;
     background-position: center;
@@ -227,8 +227,6 @@ a {
     padding: 55px 40px 60px;
 
     position: relative;
-
-    background-color: #A171FF;
 }
 
 
@@ -418,4 +416,169 @@ a {
 
     background-color: #D8C5FF;
     color: #6B00E5;
+}
+
+/* =========================
+   명언 콘텐츠 페이지
+========================= */
+
+.saying {
+    width: 100%;
+    height: 852px;
+
+    padding-top: 102px;
+
+    position: relative;
+
+
+}
+
+
+/* =========================
+   상단 제목 배너
+========================= */
+
+.saying-banner {
+    width: 80%;
+    height: 98px;
+
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 16px;
+
+    background-image: url("../images/-39 복사본.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.saying-banner h2 {
+    font-size: 23px;
+    font-weight: normal;
+
+    color: #ffffff;
+}
+
+
+/* =========================
+   콘텐츠 전체 영역
+========================= */
+
+.saying-content {
+    width: 904px;
+
+    margin: 91px auto 0;
+
+    display: flex;
+    gap: 22px;
+}
+
+
+/* =========================
+   왼쪽 카테고리
+========================= */
+
+.saying-title {
+    width: 130px;
+    height: 120px;
+
+    border-left: 2px solid;
+
+    padding-left: 10px;
+}
+
+.saying-title h2 {
+    font-size: 23px;
+    font-weight: normal;
+
+    margin-bottom: 20px;
+
+    color: #fff;
+}
+
+.saying-title p {
+    font-size: 9px;
+    line-height: 1.6;
+
+    color: #fff;
+}
+
+.saying-title span {
+    display: block;
+    font-size: 22px;
+
+    margin-top: 27px;
+
+    background-color: #fff;
+}
+
+
+/* =========================
+   오른쪽 카드 영역
+========================= */
+
+.saying-list {
+    width: 723px;
+
+    display: grid;
+    grid-template-columns: 340px 340px;
+
+    column-gap: 43px;
+    row-gap: 56px;
+}
+
+
+/* 카드 */
+
+.saying-card {
+    width: 340px;
+    height: 227px;
+
+    position: relative;
+
+    border: 1.5px solid;
+
+    border-radius: 16px;
+    overflow: hidden;
+
+    background-color: #A171FF;
+}
+
+
+/* 카드 이미지 */
+
+.saying-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* 오른쪽 화살표 버튼 */
+
+.saying-arrow {
+    width: 27px;
+    height: 27px;
+
+    position: absolute;
+    right: 11px;
+    bottom: 11px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    font-size: 17px;
+
+    background-color: #D8C5FF;
+    background-color: #2D008E;
 }
