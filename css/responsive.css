@@ -1,0 +1,188 @@
+@media (max-width: 900px) {
+
+    .header {
+        height: 110px;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .logo p {
+        font-size: 14px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .main {
+        height: 700px;
+    }
+
+    .main-text {
+        margin-left: 7%;
+    }
+
+    .main-text h2 {
+        font-size: 45px;
+    }
+
+    .main-text p {
+        font-size: 15px;
+    }
+
+    .number-menu {
+        right: 5%;
+        gap: 12px;
+    }
+
+    .number-menu a {
+        width: 45px;
+        height: 45px;
+        font-size: 17px;
+    }
+
+    .section {
+        padding: 80px 7%;
+    }
+
+    .about,
+    .planet {
+        gap: 40px;
+    }
+
+    .about-image {
+        width: 260px;
+    }
+
+    .quote-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .science-content {
+        flex-wrap: wrap;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+        height: 85px;
+    }
+
+    .home {
+        display: none;
+    }
+
+    .logo {
+        position: static;
+        transform: none;
+    }
+
+    .logo h1 {
+        font-size: 19px;
+    }
+
+    .logo p {
+        font-size: 11px;
+    }
+
+    .menu a {
+        display: none;
+    }
+
+    .hamburger {
+        width: 25px;
+        height: 23px;
+    }
+
+    .main {
+        height: 650px;
+    }
+
+    .main-text {
+        margin-left: 7%;
+        margin-right: 70px;
+    }
+
+    .main-text h2 {
+        font-size: 34px;
+    }
+
+    .main-text p {
+        font-size: 13px;
+    }
+
+    .main-text br {
+        display: none;
+    }
+
+    .number-menu {
+        right: 3%;
+        gap: 9px;
+    }
+
+    .number-menu a {
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+    }
+
+    .section {
+        padding: 65px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .about,
+    .planet,
+    .brain {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image {
+        width: 220px;
+    }
+
+    .about-info,
+    .planet-data {
+        justify-content: center;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-card {
+        height: 220px;
+    }
+
+    .science-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .science-keywords {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .planet-image,
+    .brain-image {
+        width: 100%;
+    }
+
+    .quote-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        padding: 50px 7% 25px;
+    }
+}
