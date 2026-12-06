@@ -595,7 +595,7 @@ a {
 
     padding-top: 95px;
 
-    /* [직접 입력 1] 페이지 배경 그라데이션 */
+
 }
 
 
@@ -616,7 +616,7 @@ a {
 
     z-index: 0;
 
-    /* [직접 입력 2] 시계 이미지 파일 */
+    background-image: url("../images/Firefly_보라색 계열의 톤으로 색감 변경하기.png");
 }
 
 
@@ -645,14 +645,14 @@ a {
     font-size: 34px;
     font-weight: normal;
 
-    /* [직접 입력 3] 제목 글자색 */
+    color: #ffffff;
 }
 
 
 .title-decoration span {
     font-size: 30px;
 
-    /* [직접 입력 4] 별 장식 색상 */
+    background-color: #ffffff;
 }
 
 
@@ -660,7 +660,7 @@ a {
     width: 136px;
     height: 1px;
 
-    /* [직접 입력 5] 제목 양쪽 선 색상 */
+    background-color: #ffffff;
 }
 
 
@@ -669,7 +669,7 @@ a {
 
     margin-top: 23px;
 
-    /* [직접 입력 6] 설명 글자색 */
+    color: #ffffff;
 }
 
 
@@ -704,7 +704,7 @@ a {
 
     border-right: 2px solid;
 
-    /* [직접 입력 7] 세로 구분선 색상 */
+    background-color: #;
 }
 
 
@@ -725,7 +725,7 @@ a {
 
     line-height: 1.8;
 
-    /* [직접 입력 8] 명언 글자색 */
+    color: #ffffff;
 }
 
 
@@ -740,7 +740,7 @@ a {
     justify-content: center;
     align-items: center;
 
-    /* [직접 입력 9] 모래시계 색상 */
+    color: #ffffff;
 }
 
 
@@ -752,7 +752,7 @@ a {
 
     text-align: left;
 
-    /* [직접 입력 10] 설명 글자색 */
+    color: #ffffff;
 }
 
 
@@ -763,355 +763,5 @@ a {
 
     margin-top: 18px;
 
-    /* [직접 입력 11] 출처 글자색 */
-}
-
-/* =========================
-   6. 시간의 명언 페이지
-========================= */
-
-/* =========================
-   6. 시간의 명언 페이지
-========================= */
-
-.time-saying {
-    width: 100%;
-    min-height: 878px;
-    height: auto;
-
-    padding: 90px 0 80px;
-
-    position: relative;
-
-    background: linear-gradient(110deg,
-            #100A17 0%,
-            #38204E 48%,
-            #713A99 100%);
-
     color: #ffffff;
-}
-
-
-/* 모든 글씨 흰색으로 고정 */
-
-.time-saying h2,
-.time-saying h3,
-.time-saying p,
-.time-saying span {
-    color: #ffffff;
-}
-
-
-/* =========================
-   상단 제목
-========================= */
-
-.time-header {
-    width: 100%;
-    position: relative;
-    z-index: 2;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-
-    text-align: center;
-}
-
-
-/* 제목과 장식 */
-
-.time-title {
-    width: 100%;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    gap: 22px;
-}
-
-.time-title h2 {
-    font-size: 34px;
-    font-weight: normal;
-
-    margin: 0;
-
-    white-space: nowrap;
-    color: #ffffff;
-}
-
-
-/* 가로선 */
-
-.time-line {
-    display: block;
-
-    width: 136px;
-    height: 1px;
-
-    background-color: #ffffff;
-}
-
-
-/* 별 */
-
-.time-star {
-    font-size: 30px;
-    line-height: 1;
-
-    color: #ffffff;
-}
-
-
-/* 제목 아래 설명 */
-
-.time-header p {
-    display: block;
-
-    width: 100%;
-
-    margin: 20px 0 0;
-    padding: 0;
-
-    text-align: center;
-
-    font-size: 14px;
-    line-height: 1.7;
-
-    color: #ffffff;
-}
-
-
-/* =========================
-   명언 영역
-========================= */
-
-.time-list {
-    width: 1080px;
-    max-width: 90%;
-
-    margin: 128px auto 0;
-
-    display: grid;
-
-    grid-template-columns: repeat(3, 1fr);
-
-    position: relative;
-    z-index: 2;
-}
-
-
-/* 개별 명언 */
-
-.time-card {
-    min-width: 0;
-
-    padding: 0 25px;
-
-    text-align: center;
-
-    position: relative;
-}
-
-
-/* 세로 구분선 */
-
-.time-card:not(:last-child) {
-    border-right: 1.5px solid #ffffff;
-}
-
-
-/* 명언 제목 */
-
-.time-card h3 {
-    width: 100%;
-
-    min-height: 82px;
-
-    margin: 0;
-
-    font-size: 21px;
-    font-weight: normal;
-
-    line-height: 1.8;
-
-    text-align: center;
-
-    color: #ffffff;
-}
-
-
-/* =========================
-   모래시계
-========================= */
-
-.hourglass {
-    width: 100%;
-    height: 100px;
-
-    margin: 18px auto 20px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    font-size: 85px;
-
-    color: #ffffff;
-}
-
-
-/* =========================
-   명언 설명
-========================= */
-
-.time-card .time-description {
-    display: block;
-
-    width: 100%;
-
-    margin: 0;
-    padding: 0;
-
-    font-size: 13px;
-    font-weight: normal;
-
-    line-height: 1.9;
-
-    text-align: center;
-    word-break: keep-all;
-
-    color: #ffffff;
-}
-
-
-/* 출처 */
-
-.time-card .time-source {
-    display: block;
-
-    margin-top: 20px;
-
-    font-size: 12px;
-
-    text-align: center;
-
-    color: #ffffff;
-}
-
-
-/* =========================
-   오른쪽 시계 이미지
-========================= */
-
-.time-saying::after {
-    content: "";
-
-    position: absolute;
-
-    width: 430px;
-    height: 650px;
-
-    top: 190px;
-    right: -120px;
-
-    background-image: url("../images/Firefly_보라색 계열의 톤으로 색감 변경하기.png");
-
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    z-index: 1;
-
-    pointer-events: none;
-}
-
-
-/* =========================
-   반응형
-========================= */
-
-@media (max-width: 1100px) {
-
-    .time-list {
-        width: 90%;
-        max-width: 90%;
-    }
-
-    .time-card {
-        padding: 0 15px;
-    }
-
-    .time-card h3 {
-        font-size: 18px;
-    }
-
-    .time-card .time-description {
-        font-size: 12px;
-    }
-
-    .time-saying::after {
-        width: 300px;
-        right: -100px;
-    }
-}
-
-
-@media (max-width: 700px) {
-
-    .time-saying {
-        padding: 65px 0;
-    }
-
-    .time-title {
-        gap: 10px;
-    }
-
-    .time-title h2 {
-        font-size: 26px;
-    }
-
-    .time-line {
-        width: 40px;
-    }
-
-    .time-star {
-        font-size: 22px;
-    }
-
-    .time-header p {
-        width: 90%;
-        font-size: 12px;
-    }
-
-    .time-list {
-        width: 85%;
-
-        margin-top: 70px;
-
-        grid-template-columns: 1fr;
-
-        gap: 30px;
-    }
-
-    .time-card {
-        padding: 25px 10px;
-    }
-
-    .time-card:not(:last-child) {
-        border-right: none;
-        border-bottom: 1px solid #ffffff;
-    }
-
-    .time-saying::after {
-        width: 200px;
-        height: 350px;
-
-        top: 300px;
-        right: -90px;
-
-        opacity: 0.4;
-    }
-
 }
