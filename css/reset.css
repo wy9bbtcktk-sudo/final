@@ -2,33 +2,221 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(115, 66, 167, 1) 100%);
 }
 
 body {
     width: 100%;
-    overflow-x: hidden;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
 }
 
 a {
-    color: inherit;
     text-decoration: none;
+    color: inherit;
 }
 
-img {
+
+.header {
+    width: 100%;
+    height: 142px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 46px;
+
+    position: relative;
+
+    /* [직접 입력 1] 헤더 배경 색상 또는 그라데이션 */
+}
+
+
+/* 홈페이지 버튼 */
+
+.home {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 17px;
+
+    border-radius: 30px;
+    font-size: 19px;
+
+    /* [직접 입력 2] 홈페이지 버튼 배경색 */
+    /* [직접 입력 3] 홈페이지 글자색 */
+}
+
+.home span {
+    font-size: 25px;
+}
+
+
+/* 중앙 로고 */
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    text-align: center;
+}
+
+.logo h1 {
+    font-size: 37px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    /* [직접 입력 4] 로고 글자색 */
+}
+
+.logo p {
+    font-size: 21px;
+    margin-top: 6px;
+
+    /* [직접 입력 5] 부제목 글자색 */
+}
+
+
+/* 오른쪽 메뉴 */
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    font-size: 21px;
+
+    /* [직접 입력 6] 메뉴 글자색 */
+}
+
+
+/* 햄버거 메뉴 */
+
+.menu-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.menu-icon span {
+    width: 35px;
+    height: 2px;
     display: block;
-    max-width: 100%;
+
+    /* [직접 입력 7] 햄버거 선 색상 */
 }
 
-ul,
-li {
-    list-style: none;
+
+/* =====================
+   메인 화면
+===================== */
+
+.main {
+    width: 100%;
+    height: calc(100vh - 142px);
+
+    position: relative;
+
+    /* [직접 입력 8] 실험실 배경 이미지 */
+    /* background-image: url("../images/이미지파일명.jpg"); */
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* [직접 입력 9] 왼쪽 어두운 그라데이션 */
 }
 
-button {
-    border: none;
-    cursor: pointer;
+
+/* =====================
+   왼쪽 텍스트
+===================== */
+
+.main-text {
+    position: absolute;
+
+    left: 11.3%;
+    top: 50%;
+
+    transform: translateY(-50%);
+}
+
+.main-text h2 {
+    font-size: 64px;
+    font-weight: bold;
+    letter-spacing: -2px;
+
+    margin-bottom: 20px;
+
+    /* [직접 입력 10] 메인 제목 글자색 */
+}
+
+.main-text p {
+    font-size: 20px;
+    line-height: 1.5;
+
+    /* [직접 입력 11] 설명 글자색 */
+}
+
+
+/* =====================
+   오른쪽 숫자 메뉴
+===================== */
+
+.number-menu {
+    position: absolute;
+
+    right: 11%;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 23px;
+}
+
+
+/* 숫자 원형 버튼 */
+
+.number {
+    width: 63px;
+    height: 63px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    font-size: 23px;
+
+    position: relative;
+    z-index: 2;
+
+    /* [직접 입력 12] 숫자 버튼 배경색 */
+    /* [직접 입력 13] 숫자 글자색 */
+}
+
+
+/* 숫자 뒤 가로선 */
+
+.line {
+    position: absolute;
+
+    width: 500px;
+    height: 2px;
+
+    top: 50%;
+    right: 30px;
+
+    transform: translateY(-50%);
+
+    /* [직접 입력 14] 가로선 색상 */
 }
