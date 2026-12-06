@@ -765,3 +765,293 @@ a {
 
     color: #ffffff;
 }
+
+/* =========================
+   7. 우주의 명언 페이지
+========================= */
+
+.universe-saying {
+    width: 100%;
+    min-height: 1048px;
+
+    padding: 22px 0 70px;
+
+    position: relative;
+
+    box-sizing: border-box;
+
+
+}
+
+/* =========================
+   상단 제목 영역
+========================= */
+
+.universe-saying .universe-header {
+    width: 100%;
+
+    padding-left: 3.6%;
+    padding-right: 3.6%;
+
+    display: block;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* 제목과 장식 */
+
+.universe-saying .universe-title {
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 15px;
+}
+
+
+/* 우주의 명언 제목 */
+
+.universe-saying .universe-title h2 {
+    font-size: 36px;
+    font-weight: normal;
+
+    margin: 0;
+
+    color: #ffffff;
+}
+
+
+/* 제목 오른쪽 가로선 */
+
+.universe-saying .universe-title-line {
+    display: block;
+
+    width: 136px;
+    height: 1.5px;
+
+    background-color: #ffffff;
+}
+
+
+/* 별 장식 */
+
+.universe-saying .universe-star {
+    font-size: 34px;
+    line-height: 1;
+
+    color: #ffffff;
+}
+
+
+/* 제목 아래 설명 */
+
+.universe-saying .universe-header p {
+    display: block;
+
+    margin: 25px 0 0;
+
+    font-size: 15px;
+    font-weight: normal;
+
+    line-height: 1.7;
+
+    text-align: left;
+
+    color: #ffffff;
+}
+
+
+/* =========================
+   왼쪽 행성 이미지
+========================= */
+
+.universe-saying .universe-planet {
+    width: 29%;
+    height: 835px;
+
+    position: absolute;
+
+    top: 193px;
+    left: 0;
+
+    background-image: url("../images/-39 복사본.jpg");
+
+    background-size: auto 100%;
+    background-position: right center;
+    background-repeat: no-repeat;
+
+    z-index: 0;
+
+    pointer-events: none;
+}
+
+
+/* =========================
+   명언 전체 영역
+========================= */
+
+.universe-saying .universe-list {
+    width: 68%;
+
+    margin-top: 145px;
+    margin-left: 29.6%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 95px;
+
+    position: relative;
+
+    z-index: 1;
+}
+
+
+/* =========================
+   개별 명언 영역
+========================= */
+
+.universe-saying .universe-card {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 40px;
+
+    box-sizing: border-box;
+}
+
+
+/* 첫 번째 명언 위치 */
+
+.universe-saying .universe-first {
+    margin-left: 0;
+}
+
+
+/* 두 번째 명언 위치 */
+
+.universe-saying .universe-second {
+    padding-left: 80px;
+}
+
+
+/* 세 번째 명언 위치 */
+
+.universe-saying .universe-third {
+    margin-left: 0;
+}
+
+
+/* =========================
+   숫자 원형 그래픽
+========================= */
+
+.universe-saying .universe-number {
+    width: 62px;
+    height: 62px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    font-size: 25px;
+    font-weight: normal;
+
+    background-color: #A171FF;
+
+    color: #2D008E;
+
+    color: #ffffff;
+}
+
+
+/* =========================
+   숫자 옆 가로선
+========================= */
+
+.universe-saying .universe-line {
+    width: 50px;
+    height: 1.5px;
+
+    flex-shrink: 0;
+
+    background-color: #ffffff;
+}
+
+
+/* =========================
+   명언 텍스트 영역
+========================= */
+
+.universe-saying .universe-text {
+    flex: 1;
+
+    min-width: 0;
+
+    text-align: left;
+}
+
+
+/* 명언 제목 */
+
+.universe-saying .universe-text h3 {
+    font-size: 23px;
+    font-weight: normal;
+
+    margin: 0 0 32px;
+
+    line-height: 1.5;
+
+    text-align: left;
+
+    color: #ffffff;
+}
+
+
+/* 명언 설명 */
+
+.universe-saying .universe-text p {
+    display: block;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    font-size: 14px;
+    font-weight: normal;
+
+    line-height: 1.65;
+
+    text-align: left;
+
+    color: #ffffff;
+}
+
+
+/* 출처 */
+
+.universe-saying .universe-source {
+    display: block;
+
+    margin-top: 10px;
+
+    font-size: 12px;
+    font-weight: normal;
+
+    text-align: left;
+
+    color: #ffffff;
+}
