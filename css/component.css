@@ -189,7 +189,7 @@
 /* 궤도 인물 사진 */
 
 .profile-person {
-    background-image: url("../z.images/궤도.png");
+    background-image: url("../z.images/orbit.png");
     background-size: contain;
     background-position: center bottom;
     background-repeat: no-repeat;
