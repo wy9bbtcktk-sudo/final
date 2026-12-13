@@ -1,0 +1,668 @@
+/* 홈페이지 버튼 */
+.home-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 176px;
+    height: 64px;
+    padding: 14px 20px;
+    border-radius: 30px;
+
+    background-color: var(--color-lite_violet);
+    color: var(--color-white);
+
+    font-size: 24px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* 홈페이지 버튼 호버 효과 */
+
+.home-button:hover {
+    background-color: var(--color-hard_violet);
+}
+
+
+/* 홈페이지 아이콘 */
+
+.home-icon {
+    width: 24px;
+    height: 24px;
+
+    /* 홈페이지 아이콘 이미지 삽입 */
+    background-image: url("../z.images/홈페이지 아이콘.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+/* 중앙 로고 디테일 */
+
+.logo h1 {
+    font-size: 42px;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.logo h2 {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+
+/* 오른쪽 상단 메뉴 */
+
+.header-nav .btn1 {
+    font-size: 24px;
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+
+/* 메뉴 아이콘 */
+
+.menu-icon {
+    width: 40px;
+    height: 40px;
+
+    object-fit: contain;
+    cursor: pointer;
+    transition: filter 0.3s;
+
+    margin-left: -12px;
+}
+
+.menu-icon:hover {
+    color: var(--color-white_violet);
+}
+
+
+/* 메인 화면 배경 이미지 */
+
+.hero {
+    background-image:
+        linear-gradient(to right,
+            rgba(0, 0, 0, 0.95) 0%,
+            rgba(0, 0, 0, 0.5) 30%,
+            transparent 65%), url("../z.images/1페이지.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* 메인 제목 */
+
+.hero-text h3 {
+    font-size: 72px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    color: var(--white);
+}
+
+
+/* 메인 설명 */
+
+.hero-text .t2 {
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: -0.5px;
+
+    color: var(--white);
+}
+
+
+/* 원형 숫자 버튼 */
+
+.number {
+    width: 88px;
+    height: 88px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    padding: 0;
+
+    background-color: var(--color-lite_violet);
+    color: var(--color-black);
+
+    border-radius: 50%;
+
+    font-size: 32px;
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+
+/* 호버 시 나타나는 글씨 */
+
+.hover-text {
+    position: absolute;
+    right: 100px;
+
+    font-size: 32px;
+    color: var(--color-white);
+
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 0.3s;
+}
+
+
+/* 호버 시 글씨 나타나기 */
+
+.number-item:hover .hover-text {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* 호버 시 원형 색상 변경 */
+
+.number-item:hover .number {
+    background-color: var(--color-hard_violet);
+    color: var(--color-white);
+}
+
+/* 두 번째 페이지 */
+
+/* 보라색 배경 원 */
+
+.profile-circle {
+    background-color: var(--color-hard_violet);
+    border-radius: 50%;
+}
+
+
+/* 궤도 인물 사진 */
+
+.profile-person {
+    background-image: url("../z.images/Firefly_하단을 둥글게 자르기 511228.png");
+    background-size: contain;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+}
+
+
+/* 흰색 궤도 선 */
+
+.orbit {
+    border: 2.5px solid var(--color-white);
+    border-radius: 50%;
+}
+
+
+/* 앞쪽 궤도의 위쪽 부분 숨기기 */
+
+.orbit-front {
+    clip-path: inset(50% -10px -10px -10px);
+}
+
+
+/* 궤도 위의 작은 흰색 원 */
+
+.orbit-dot {
+    background-color: var(--color-white);
+    border-radius: 50%;
+}
+
+
+/* 오른쪽 소개 박스 */
+
+.profile-card {
+    background-color: var(--color-white_violet);
+    border-radius: 30px;
+    box-shadow: inset -5px -5px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+/* SNS 버튼 */
+
+.sns-button {
+    background-color: var(--color-white_violet);
+    border-radius: 30px;
+    box-shadow: inset -5px -5px 8px rgba(0, 0, 0, 0.2);
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* SNS 버튼 호버 효과 */
+
+.sns-button:hover {
+    background-color: var(--color-hard_violet);
+    color: var(--color-white);
+}
+
+/* 상단 우주 배너 이미지 */
+
+.saying-banner {
+    background-image: url("../z.images/명언배너.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 25px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+/* 왼쪽 세로선 */
+
+.saying-line {
+    background-color: var(--color-white);
+}
+
+
+/* 왼쪽 별 모양 */
+
+.saying-star {
+    font-size: 36px;
+    color: var(--color-white);
+    line-height: 1;
+}
+
+/* 개별 카드 공통 디자인 */
+
+.saying-card {
+    border: 2px solid var(--color-lite_violet);
+    border-radius: 24px;
+
+    cursor: pointer;
+}
+
+
+/* 기본 카드 이미지 공통 */
+
+.saying-front {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 22px;
+
+    opacity: 1;
+    transition: opacity 0.3s;
+}
+
+
+/* 첫 번째 카드 이미지 */
+
+.saying-img1 {
+    background-image: url("../z.images/3-1.png");
+}
+
+
+/* 두 번째 카드 이미지 */
+
+.saying-img2 {
+    background-image: url("../z.images/3-2.png");
+}
+
+
+/* 세 번째 카드 이미지 */
+
+.saying-img3 {
+    background-image: url("../z.images/3-3.jpg");
+}
+
+
+/* 네 번째 카드 이미지 */
+
+.saying-img4 {
+    background-image: url("../z.images/3-4.png");
+}
+
+
+/* 원형 화살표 버튼 */
+
+.saying-arrow {
+    background-color: var(--color-white_violet);
+    color: var(--color-blue_violet);
+
+    border-radius: 50%;
+
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* 호버 시 나타나는 보라색 카드 */
+
+.saying-back {
+    background-color: var(--color-hard_violet);
+    border-radius: 22px;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+
+/* 카드 내부 명언 제목 박스 */
+
+.quote-title {
+    background-color: var(--color-blue_violet);
+
+    border: 1.5px solid var(--color-white_violet);
+    border-radius: 16px;
+
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+/* 호버 시 기본 이미지 숨기기 */
+
+.saying-card:hover .saying-front {
+    opacity: 0;
+}
+
+
+/* 호버 시 명언 화면 나타내기 */
+
+.saying-card:hover .saying-back {
+    opacity: 1;
+    visibility: visible;
+}
+
+.saying-banner {
+    width: 80%;
+    height: 150px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.saying-content {
+    width: 94%;
+    margin: 140px auto 0;
+
+    display: flex;
+    gap: 3%;
+}
+
+.saying-title {
+    width: 14%;
+    flex-shrink: 0;
+}
+
+.saying-grid {
+    width: 80%;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 85px 65px;
+}
+
+.saying-card {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    min-height: 350px;
+    position: relative;
+}
+
+.saying-front,
+.saying-back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.saying-arrow {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 상단 제목 양쪽 가로선 */
+
+.time-line {
+    background-color: var(--color-white);
+}
+
+
+/* 명언 사이 세로 구분선 */
+
+.time-divider {
+    background-color: var(--color-white);
+}
+
+
+/* 오른쪽 시계 이미지 */
+
+.time-clock {
+    background-image: url("../z.images/4페이지_시계.png");
+
+    background-size: auto 100%;
+    background-position: left center;
+    background-repeat: no-repeat;
+
+    opacity: 0.7;
+}
+
+/* 제목 옆 가로선 색상 */
+
+.space-title-line {
+    background-color: var(--color-white);
+}
+
+
+/* 왼쪽 달 이미지 삽입 */
+
+.space-moon {
+    background-image: url("../z.images/보라색달.png");
+
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+/* 원형 숫자 디자인 */
+
+.space-number {
+    background-color: var(--color-lite_violet);
+    border: 2px solid var(--color-white);
+    border-radius: 50%;
+
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+/* 숫자 옆 연결선 색상 */
+
+.space-line {
+    background-color: var(--color-white);
+}
+
+
+/* 글씨 색상 전환 효과 */
+
+.space-text h5,
+.space-description,
+.space-source {
+    transition: color 0.3s;
+}
+
+
+/* 호버 시 원형 숫자 색상 변경 */
+
+.space-item:hover .space-number {
+    background-color: var(--color-hard_violet);
+    color: var(--color-white);
+}
+
+
+/* 호버 시 명언 글씨 색상 변경 */
+
+.space-item:hover .space-text h5,
+.space-item:hover .space-description,
+.space-item:hover .space-source {
+    color: var(--color-white);
+}
+
+/* 기본 상태에서 명언 숨기기 */
+
+.love-quote {
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.3s;
+}
+
+
+/* 첫 번째 카드 호버 */
+
+.love-card1:hover~.love-quotes .love-quote1 {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* 두 번째 카드 호버 */
+
+.love-card2:hover~.love-quotes .love-quote2 {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* 세 번째 카드 호버 */
+
+.love-card3:hover~.love-quotes .love-quote3 {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 홈페이지 버튼과 SNS 버튼 */
+
+.home-button,
+.sns-button {
+    transition: background-color 0.3s,
+        color 0.3s,
+        transform 0.3s;
+}
+
+.home-button:hover,
+.sns-button:hover {
+    transform: translateY(-3px);
+}
+
+
+/* 상단 메뉴 */
+
+.header-nav .btn1 {
+    transition: color 0.3s;
+}
+
+.header-nav .btn1:hover {
+    color: var(--color-lite_violet);
+}
+
+
+/* 메인 화면 숫자 버튼 */
+
+.number {
+    transition: background-color 0.3s,
+        color 0.3s,
+        transform 0.3s,
+        box-shadow 0.3s;
+}
+
+.number-item:hover .number {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(161, 113, 255, 0.5);
+}
+
+
+/* 궤도 소개 박스 */
+
+.profile-card {
+    transition: transform 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* 인간의 명언 카드 */
+
+.saying-card {
+    transition: border-color 0.3s,
+        box-shadow 0.3s;
+}
+
+.saying-card:hover {
+    border-color: var(--color-white_violet);
+    box-shadow: 0 0 20px rgba(161, 113, 255, 0.4);
+}
+
+.saying-front,
+.saying-back {
+    transition: opacity 0.5s,
+        visibility 0.5s;
+}
+
+
+/* 우주의 명언 숫자 버튼 */
+
+.space-number {
+    transition: background-color 0.3s,
+        color 0.3s,
+        box-shadow 0.3s;
+}
+
+.space-item:hover .space-number {
+    box-shadow: 0 0 15px rgba(161, 113, 255, 0.6);
+}
+
+
+/* 사랑의 명언 이미지 카드 */
+
+.love-card {
+    transition: border-color 0.3s,
+        box-shadow 0.3s;
+}
+
+.love-card:hover {
+    border-color: var(--color-white);
+    box-shadow: 0 0 20px rgba(161, 113, 255, 0.4);
+}
+
+
+/* 오늘의 실험 설명 박스 */
+
+.experiment-card {
+    transition: transform 0.3s;
+}
+
+.experiment-card:hover {
+    transform: translateY(-5px);
+}

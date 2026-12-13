@@ -1,0 +1,568 @@
+:root {
+    --color-black: #000000;
+    --color-white: #FFFFFF;
+    --color-lite_violet: #a171ff;
+    --color-hard_violet: #6b00e5;
+    --color-white_violet: #d8c5ff;
+    --color-blue_violet: #2d008e;
+    --font-ko: 'Noto Sans KR', sans-serif;
+    --font-en: 'Space Grotesk', sans-serif;
+}
+
+html {
+    overflow-x: clip;
+}
+
+body {
+    background: linear-gradient(to right, #000000, #7342A7);
+    color: var(--color-white);
+    font-family: var(--font-ko);
+    margin: 0;
+    overflow-x: clip;
+}
+
+h1 {
+    font-family: var(--font-en);
+    font-size: 54px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 2.7px;
+}
+
+
+/* 영문 서브 로고 */
+
+h2 {
+    font-family: var(--font-en);
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+/* 명언의 과학 제목 */
+
+h3 {
+    font-family: var(--font-ko);
+    font-size: 90px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 4.5px;
+}
+
+
+/* 오른쪽 상단 메뉴 글씨 */
+
+.btn1 {
+    font-family: var(--font-ko);
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+
+/* 메인 화면 설명 글씨 */
+
+.t2 {
+    font-family: var(--font-ko);
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+/* 두 번째 페이지 상단 제목 */
+
+h4 {
+    font-family: var(--font-ko);
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    color: var(--color-white);
+}
+
+
+/* 출생, 국적, MBTI */
+
+.profile-info {
+    font-family: var(--font-ko);
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    color: var(--color-white);
+}
+
+
+/* 소개 박스 소제목 */
+
+h5 {
+    font-family: var(--font-ko);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%;
+    /* 30px */
+    color: var(--color-hard_violet);
+}
+
+
+/* 소개 박스 본문 */
+
+.profile-card p {
+    font-family: var(--font-ko);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%;
+    /* 28.8px */
+    color: var(--color-black);
+}
+
+
+/* SNS 버튼 글씨 */
+
+.sns-button {
+    font-family: var(--font-ko);
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--color-hard_violet);
+}
+
+/* 세 번째 페이지 상단 배너 제목 */
+
+.saying-banner h4 {
+    font-family: var(--font-en);
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+/* 인간의 명언 제목 */
+
+.saying-text h4 {
+    font-family: var(--font-ko);
+    font-size: 35px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+
+/* 왼쪽 설명 글씨 */
+
+.saying-text p {
+    font-family: var(--font-ko);
+    font-size: 18 px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%;
+    /* 30px */
+}
+
+
+/* 카드 내부 명언 */
+
+.quote-title h5 {
+    font-family: var(--font-ko);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+
+    color: var(--color-white);
+    text-align: center;
+}
+
+
+/* 카드 내부 본문 */
+
+.quote-text {
+    font-family: var(--font-ko);
+    font-size: 14px;
+    font-style: regular;
+    font-weight: 400;
+
+    color: var(--color-white);
+    text-align: center;
+}
+
+
+/* 카드 내부 출처 */
+
+.quote-source {
+    font-family: var(--font-ko);
+    font-size: 12px;
+    font-style: regular;
+    font-weight: 400;
+
+    color: var(--color-white_violet);
+}
+
+/* 네 번째 페이지 상단 제목 */
+
+.time-title h4 {
+    font-family: var(--font-ko);
+    font-size: 35px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--color-white);
+}
+
+
+/* 상단 제목 아래 설명 */
+
+.time-subtitle {
+    font-family: var(--font-ko);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-white);
+}
+
+
+/* 개별 명언 제목 */
+
+.time-card .time-quote {
+    font-family: var(--font-ko);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-white);
+
+    text-align: center;
+    word-break: keep-all;
+}
+
+
+/* 명언 설명 본문 */
+
+.time-text {
+    font-family: var(--font-ko);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: -0.3px;
+    color: var(--color-white);
+
+    text-align: center;
+    word-break: keep-all;
+}
+
+
+/* 명언 출처 */
+
+.time-source {
+    font-family: var(--font-ko);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-white);
+
+    text-align: center;
+}
+
+
+/* 상단 별 모양 */
+
+.time-star {
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--color-white);
+}
+
+/* 우주의 명언 상단 제목 */
+
+.space-heading h4 {
+    font-family: var(--font-ko);
+    font-size: 35px;
+    font-weight: 500;
+    color: var(--color-white);
+    white-space: nowrap;
+}
+
+
+/* 상단 설명 글씨 */
+
+.space-subtitle {
+    font-family: var(--font-ko);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--color-white);
+}
+
+
+/* 별 모양 */
+
+.space-star {
+    font-size: 36px;
+    color: var(--color-white);
+}
+
+
+/* 원형 숫자 글씨 */
+
+.space-number {
+    font-family: var(--font-ko);
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--color-blue_violet);
+}
+
+
+/* 명언 제목 */
+
+.space-text h5 {
+    font-family: var(--font-ko);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-white_violet);
+}
+
+
+/* 명언 설명 */
+
+.space-description {
+    font-family: var(--font-ko);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--color-white_violet);
+}
+
+
+/* 명언 출처 */
+
+.space-source {
+    font-family: var(--font-ko);
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--color-white_violet);
+}
+
+/* 사랑의 명언 상단 제목 */
+
+.love-heading h4 {
+    font-family: var(--font-ko);
+    font-size: 35px;
+    font-weight: 500;
+    color: var(--color-white);
+}
+
+
+/* 제목 양쪽 별 */
+
+.love-star {
+    font-size: 36px;
+    color: var(--color-white);
+    line-height: 1;
+}
+
+
+/* 제목 양쪽 가로선 */
+
+.love-line {
+    background-color: var(--color-white);
+}
+
+
+/* 상단 설명 글씨 */
+
+.love-subtitle {
+    font-family: var(--font-ko);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--color-white);
+}
+
+
+/* 이미지 카드 공통 디자인 */
+
+.love-card {
+    border: 1.5px solid var(--color-lite_violet);
+    border-radius: 25px;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    cursor: pointer;
+}
+
+
+/* 첫 번째 카드 이미지 */
+
+.love-card1 {
+    background-image: url("../z.images/5-1.png");
+}
+
+
+/* 두 번째 카드 이미지 */
+
+.love-card2 {
+    background-image: url("../z.images/5-2.jpg");
+}
+
+
+/* 세 번째 카드 이미지 */
+
+.love-card3 {
+    background-image: url("../z.images/5-3.png");
+}
+
+
+/* 카드 오른쪽 하단 숫자 디자인 */
+
+.love-number {
+    background-color: var(--color-white_violet);
+    color: var(--color-blue_violet);
+
+    border-radius: 30px;
+
+    font-family: var(--font-ko);
+    font-size: 26px;
+    font-weight: 500;
+}
+
+
+/* 하단 명언 제목 */
+
+.love-quote h5 {
+    font-family: var(--font-ko);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+
+    color: var(--color-white);
+}
+
+
+/* 하단 명언 본문 */
+
+.love-description {
+    font-family: var(--font-ko);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    color: var(--color-white);
+}
+
+
+/* 하단 출처 */
+
+.love-source {
+    font-family: var(--font-ko);
+    font-size: 12px;
+    font-weight: 400;
+
+    color: var(--color-white);
+}
+
+/* 오늘의 실험 상단 제목 */
+
+.experiment-heading h4 {
+    font-family: var(--font-ko);
+    font-size: 40px;
+    font-weight: 500;
+
+    color: var(--color-white);
+}
+
+
+/* 제목 양쪽 별 */
+
+.experiment-star {
+    font-size: 36px;
+    line-height: 1;
+
+    color: var(--color-white);
+}
+
+
+/* 제목 양쪽 가로선 */
+
+.experiment-line {
+    background-color: var(--color-white);
+}
+
+
+/* 상단 설명 글씨 */
+
+.experiment-subtitle {
+    font-family: var(--font-ko);
+    font-size: 16px;
+    font-weight: 400;
+
+    color: var(--color-white);
+}
+
+
+/* 설명 박스 배경 */
+
+.experiment-card {
+    background-color: var(--color-white_violet);
+
+    border-radius: 24px;
+}
+
+
+/* 설명 박스 위의 소제목 디자인 */
+
+.experiment-card h5 {
+    background-color: var(--color-hard_violet);
+
+    border-radius: 25px;
+
+    font-family: var(--font-ko);
+    font-size: 22px;
+    font-weight: 500;
+
+    color: var(--color-white);
+}
+
+
+/* 설명 박스 내부 본문 */
+
+.experiment-card p {
+    font-family: var(--font-ko);
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.7;
+    letter-spacing: -0.3px;
+
+    color: var(--color-blue_violet);
+}
+
+
+/* 중앙 뇌 이미지 */
+
+.experiment-brain {
+    background-image: url("../z.images/뇌.png");
+
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 마지막 페이지 상단 배경 */
+
+.footer-logo {
+    background-color: var(--color-hard_violet);
+}
+
+
+/* 마지막 페이지 하단 배경 */
+
+.footer-info {
+    background-color: #240570;
+}

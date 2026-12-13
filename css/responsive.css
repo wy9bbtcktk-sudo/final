@@ -1,0 +1,1275 @@
+@media screen and (max-width: 767px) {
+
+    /* ============================== */
+    /* 모바일 공통 설정 */
+    /* ============================== */
+
+    body {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 26px;
+        letter-spacing: 1px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    h3 {
+        font-size: 38px;
+    }
+
+    h4 {
+        font-size: 26px;
+    }
+
+    h5 {
+        font-size: 18px;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+
+    /* ============================== */
+    /* 첫 번째 페이지 : 메인 화면 */
+    /* ============================== */
+
+
+    /* 상단 헤더 */
+
+    .header {
+        height: 80px;
+        padding: 0 4%;
+
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: 10px;
+    }
+
+
+    /* 홈페이지 버튼 */
+
+    .home-button {
+        width: 75px;
+        height: 30px;
+        padding: 5px;
+
+        font-size: 10px;
+        gap: 4px;
+
+        flex-shrink: 0;
+    }
+
+    .home-icon {
+        width: 12px;
+        height: 12px;
+    }
+
+
+    /* 중앙 로고 */
+
+    .logo {
+        width: auto;
+
+        position: static;
+        transform: none;
+        order: 0;
+
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 16px;
+        letter-spacing: 0.3px;
+        margin-bottom: 3px;
+
+        white-space: nowrap;
+    }
+
+    .logo h2 {
+        font-size: 10px;
+        white-space: nowrap;
+    }
+
+
+    /* 오른쪽 상단 메뉴 */
+
+    .header-nav {
+        gap: 5px;
+    }
+
+    .header-nav .btn1 {
+        font-size: 10px;
+        white-space: nowrap;
+    }
+
+    .menu-icon {
+        width: 16px;
+        height: 16px;
+
+        margin-left: 0;
+        flex-shrink: 0;
+    }
+
+    /* 메인 화면 전체 */
+
+    .hero {
+        min-height: 650px;
+        padding: 80px 6% 45px;
+
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: space-between;
+
+        background-position: 65% center;
+    }
+
+
+    /* 메인 제목 및 설명 */
+
+    .hero-text {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .hero-text h3 {
+        font-size: 40px;
+        letter-spacing: 1px;
+        color: var(--color-white);
+    }
+
+    .hero-text .t2 {
+        font-size: 15px;
+        line-height: 1.7;
+        color: var(--color-white);
+        word-break: keep-all;
+    }
+
+    .hero-text br {
+        display: none;
+    }
+
+
+    /* 숫자 메뉴 배치 */
+
+    .number-menu {
+        width: 100%;
+
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 25px 10px;
+    }
+
+    .number-item {
+        flex-direction: column-reverse;
+        justify-content: flex-end;
+        align-items: center;
+
+        gap: 10px;
+    }
+
+
+    /* 숫자 버튼 */
+
+    .number {
+        width: 48px;
+        height: 48px;
+
+        font-size: 22px;
+    }
+
+
+    /* 모바일에서는 메뉴 글씨 항상 표시 */
+
+    /* 기본 상태에서 글씨 숨기기 */
+
+    .hover-text {
+        position: static;
+
+        font-size: 12px;
+        text-align: center;
+
+        opacity: 0;
+        visibility: hidden;
+
+        transition: 0.3s;
+    }
+
+
+    /* 호버 시 글씨 나타나기 */
+
+    .number-item:hover .hover-text {
+        opacity: 1;
+        visibility: visible;
+    }
+
+
+    /* 호버 시 숫자 버튼 색상 변경 */
+
+    .number-item:hover .number {
+        background-color: var(--color-hard_violet);
+        color: var(--color-white);
+    }
+
+
+
+    /* ============================== */
+    /* 두 번째 페이지 : 궤도 소개 */
+    /* ============================== */
+
+
+    .profile {
+        min-height: auto;
+        padding: 70px 6%;
+    }
+
+
+    /* 상단 제목 */
+
+    .profile-header h4 {
+        font-size: 28px;
+    }
+
+
+    /* 출생, 국적, MBTI */
+
+    .profile-info {
+        font-size: 14px;
+
+        flex-wrap: wrap;
+        gap: 12px;
+
+        margin-top: 25px;
+    }
+
+
+    /* 인물 이미지와 설명 박스 */
+
+    .profile-content {
+        flex-direction: column;
+        gap: 40px;
+
+        margin-top: 10px;
+    }
+
+
+    /* 인물 이미지 전체 영역 */
+
+    .profile-image {
+        width: 90%;
+        max-width: 380px;
+        height: 390px;
+
+        top: -30px;
+        margin-bottom: -30px;
+    }
+
+
+    /* 보라색 배경 원 */
+
+    .profile-circle {
+        width: 84%;
+    }
+
+
+    /* 인물 사진 */
+
+    .profile-person {
+        width: 84%;
+        height: 85%;
+    }
+
+
+    /* 흰색 궤도 선 */
+
+    .orbit {
+        width: 105%;
+        height: 100px;
+
+        border-width: 1.5px;
+    }
+
+    .orbit1 {
+        top: 60%;
+    }
+
+    .orbit2 {
+        top: 64%;
+    }
+
+
+    /* 궤도 위 작은 원 */
+
+    .orbit-dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .dot1 {
+        right: -4px;
+    }
+
+    .dot2 {
+        bottom: -4px;
+    }
+
+    .dot3 {
+        left: -4px;
+    }
+
+    .dot4 {
+        bottom: -4px;
+    }
+
+
+    /* 소개 박스 전체 */
+
+    .profile-description {
+        width: 100%;
+        gap: 20px;
+    }
+
+
+    /* 개별 소개 박스 */
+
+    .profile-card {
+        min-height: auto;
+        padding: 22px;
+
+        border-radius: 20px;
+    }
+
+    .profile-card h5 {
+        font-size: 17px;
+    }
+
+    .profile-card p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* SNS 버튼 */
+
+    .sns-menu {
+        width: 100%;
+        gap: 10px;
+
+        margin-top: 10px;
+    }
+
+    .sns-button {
+        width: 33.33%;
+        height: 42px;
+
+        font-size: 13px;
+    }
+
+
+
+    /* ============================== */
+    /* 세 번째 페이지 : 인간의 명언 */
+    /* ============================== */
+
+
+    .saying {
+        min-height: auto;
+        padding: 60px 0 80px;
+    }
+
+
+    /* 상단 우주 배너 */
+
+    .saying-banner {
+        width: 90%;
+        height: 100px;
+
+        border-radius: 18px;
+    }
+
+    .saying-banner h4 {
+        font-size: 26px;
+    }
+
+
+    /* 제목과 카드 전체 배치 */
+
+    .saying-content {
+        width: 88%;
+        margin: 55px auto 0;
+
+        flex-direction: column;
+        gap: 40px;
+    }
+
+
+    /* 인간의 명언 제목 영역 */
+
+    .saying-title {
+        width: 100%;
+        padding-left: 15px;
+        padding-bottom: 15px;
+    }
+
+    .saying-text {
+        gap: 15px;
+    }
+
+    .saying-text h4 {
+        font-size: 26px;
+    }
+
+    .saying-text p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* 왼쪽 세로선과 별 */
+
+    .saying-line {
+        height: 100%;
+    }
+
+    .saying-star {
+        font-size: 24px;
+
+        top: 100%;
+        left: 0;
+
+        transform: translateX(-50%);
+    }
+
+
+    /* 카드 1열 배치 */
+
+    .saying-grid {
+        width: 100%;
+        min-width: 0;
+
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+
+    /* 개별 카드 */
+
+    .saying-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        height: auto;
+        min-height: 360px;
+        aspect-ratio: auto;
+
+        position: relative;
+        border-radius: 20px;
+    }
+
+
+    /* 기본 이미지 화면 */
+
+    .saying-front {
+        width: 100%;
+        height: 100%;
+
+        position: absolute;
+        top: 0;
+        left: 0;
+
+        padding: 15px;
+        border-radius: 18px;
+
+        opacity: 1;
+        transition: opacity 0.3s;
+    }
+
+
+    /* 호버 시 나타나는 명언 화면 */
+
+    .saying-back {
+        width: 100%;
+        max-width: 100%;
+        height: 100%;
+
+        position: absolute;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+
+        padding: 20px;
+        gap: 18px;
+
+        border-radius: 18px;
+        box-sizing: border-box;
+
+        opacity: 0;
+        visibility: hidden;
+
+        overflow-y: auto;
+
+        transition: opacity 0.3s, visibility 0.3s;
+    }
+
+
+    /* 호버 시 이미지 숨기기 */
+
+    .saying-card:hover .saying-front {
+        opacity: 0;
+    }
+
+
+    /* 호버 시 명언 나타나기 */
+
+    .saying-card:hover .saying-back {
+        opacity: 1;
+        visibility: visible;
+    }
+
+
+    /* 화살표 버튼 */
+
+    .saying-arrow {
+        display: flex;
+    }
+
+
+    /* 명언 제목 박스 */
+
+    .quote-title {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 65px;
+
+        padding: 12px;
+        border-radius: 12px;
+
+        flex-shrink: 0;
+    }
+
+
+    /* 명언 제목 글씨 */
+
+    .quote-title h5 {
+        width: 100%;
+
+        font-size: 17px;
+        line-height: 1.5;
+
+        text-align: center;
+        white-space: normal;
+        word-break: keep-all;
+    }
+
+
+    /* 명언 본문 */
+
+    .quote-text {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+
+        font-size: 13px;
+        line-height: 1.7;
+
+        text-align: center;
+        white-space: normal;
+        word-break: keep-all;
+        overflow-wrap: break-word;
+    }
+
+
+    /* 명언 출처 */
+
+    .quote-source {
+        width: 100%;
+
+        font-size: 11px;
+        margin-top: 10px;
+
+        text-align: left;
+        white-space: normal;
+    }
+
+
+    /* ============================== */
+    /* 네 번째 페이지 : 시간의 명언 */
+    /* ============================== */
+
+
+    .time-saying {
+        min-height: auto;
+        padding: 70px 6% 80px;
+    }
+
+
+    /* 상단 제목 */
+
+    .time-header {
+        gap: 15px;
+    }
+
+    .time-title {
+        gap: 8px;
+    }
+
+    .time-title h4 {
+        font-size: 26px;
+        margin: 0 5px;
+    }
+
+
+    /* 제목 양쪽 가로선과 별 */
+
+    .time-line {
+        width: 35px;
+        height: 1px;
+    }
+
+    .time-star {
+        font-size: 22px;
+    }
+
+
+    /* 상단 설명 */
+
+    .time-subtitle {
+        font-size: 13px;
+        line-height: 1.6;
+        word-break: keep-all;
+    }
+
+    /* 모바일에서 시계 배경 이미지 제거 */
+
+    .time-clock {
+        display: none;
+    }
+
+    /* 명언 전체 영역 */
+
+    .time-content {
+        width: 100%;
+        margin: 55px auto 0;
+
+        flex-direction: column;
+        gap: 35px;
+    }
+
+
+    /* 개별 명언 */
+
+    .time-card {
+        width: 100%;
+        flex: none;
+
+        padding: 0 10px;
+    }
+
+
+    /* 명언 제목 */
+
+    .time-card .time-quote {
+        height: auto;
+
+        font-size: 19px;
+        line-height: 1.6;
+    }
+
+
+    /* 모래시계 이미지 */
+
+    .hourglass {
+        width: 45px;
+        height: 55px;
+
+        margin-top: 25px;
+        margin-bottom: 25px;
+    }
+
+
+    /* 명언 본문 */
+
+    .time-text {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* 출처 */
+
+    .time-source {
+        font-size: 11px;
+        padding-top: 18px;
+    }
+
+
+    /* 세로 구분선을 가로 구분선으로 변경 */
+
+    .time-divider {
+        width: 100%;
+        height: 1px;
+    }
+
+
+    /* 시계 배경 이미지 */
+
+    .time-clock {
+        width: 500px;
+        height: 500px;
+
+        top: 50%;
+        right: -250px;
+
+        opacity: 0.15;
+    }
+
+
+
+    /* ============================== */
+    /* 다섯 번째 페이지 : 우주의 명언 */
+    /* ============================== */
+
+
+    .space {
+        min-height: auto;
+        padding: 70px 6% 80px;
+    }
+
+
+    /* 상단 제목 */
+
+    .space-heading {
+        gap: 10px;
+    }
+
+    .space-heading h4 {
+        font-size: 26px;
+    }
+
+
+    /* 가로선과 별 */
+
+    .space-title-line {
+        width: 65px;
+        height: 1px;
+    }
+
+    .space-star {
+        font-size: 24px;
+    }
+
+
+    /* 상단 설명 */
+
+    .space-subtitle {
+        font-size: 14px;
+        line-height: 1.6;
+
+        margin-top: 20px;
+    }
+
+
+    /* 달 배경 이미지 제거 */
+
+    .space-moon {
+        display: none;
+    }
+
+
+    /* 명언 전체 영역 */
+
+    .space-content {
+        width: 100%;
+        margin: 50px auto 0;
+
+        gap: 45px;
+    }
+
+
+    /* 개별 명언 */
+
+    .space-item {
+        width: 100%;
+
+        flex-wrap: wrap;
+        align-items: center;
+
+        gap: 15px;
+    }
+
+
+
+    /* 두 번째 명언 위치 초기화 */
+
+    .space-item2 {
+        width: 100%;
+        margin-left: 0;
+    }
+
+
+    /* 원형 숫자 */
+
+    .space-number {
+        width: 48px;
+        height: 48px;
+
+        font-size: 22px;
+    }
+
+
+    /* 숫자 옆 연결선 */
+
+    .space-line {
+        width: 35px;
+        height: 1px;
+    }
+
+
+    /* 명언 글씨 영역 */
+
+    .space-text {
+        width: 100%;
+        flex: none;
+    }
+
+
+    /* 명언 제목 */
+
+    .space-text h5 {
+        font-size: 19px;
+        line-height: 1.5;
+
+        margin-bottom: 18px;
+
+        color: var(--color-white);
+    }
+
+
+    /* 명언 본문 */
+
+    .space-description {
+        font-size: 14px;
+        line-height: 1.7;
+
+        color: var(--color-white);
+    }
+
+
+    /* 명언 출처 */
+
+    .space-source {
+        font-size: 11px;
+        margin-top: 15px;
+
+        color: var(--color-white_violet);
+    }
+
+    /* 기본 글씨 색상 */
+
+    .space-text h5,
+    .space-description,
+    .space-source {
+        color: var(--color-white_violet);
+
+        transition: color 0.3s;
+    }
+
+
+    /* 호버 시 글씨 색상 변경 */
+
+    .space-item:hover .space-text h5,
+    .space-item:hover .space-description,
+    .space-item:hover .space-source {
+        color: var(--color-white);
+    }
+
+
+    /* 호버 시 원형 숫자 색상 변경 */
+
+    .space-item:hover .space-number {
+        background-color: var(--color-hard_violet);
+        color: var(--color-white);
+    }
+
+
+
+    /* ============================== */
+    /* 여섯 번째 페이지 : 사랑의 명언 */
+    /* ============================== */
+
+
+    .love {
+        min-height: auto;
+        padding: 70px 6% 80px;
+    }
+
+
+    /* 상단 제목 */
+
+    .love-heading {
+        gap: 8px;
+    }
+
+    .love-heading h4 {
+        font-size: 26px;
+        margin: 0 5px;
+
+        white-space: nowrap;
+    }
+
+
+    /* 제목 양쪽 가로선과 별 */
+
+    .love-line {
+        width: 35px;
+        height: 1px;
+    }
+
+    .love-star {
+        font-size: 22px;
+    }
+
+
+    /* 상단 설명 */
+
+    .love-subtitle {
+        font-size: 14px;
+        margin-top: 20px;
+    }
+
+
+    /* 카드와 명언 전체 배치 */
+
+    .love-content {
+        width: 100%;
+        margin: 45px auto 0;
+
+        display: grid;
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    /* 개별 이미지 카드 */
+
+    .love-card {
+        width: 100%;
+        aspect-ratio: 1.83 / 1;
+
+        border-radius: 18px;
+    }
+
+
+    /* 카드 오른쪽 하단 숫자 */
+
+    .love-number {
+        width: 50px;
+        height: 30px;
+
+        right: 12px;
+        bottom: 12px;
+
+        font-size: 18px;
+    }
+
+
+    /* 명언을 카드와 함께 배치 */
+
+    .love-quotes {
+        display: contents;
+    }
+
+
+    /* 개별 명언 */
+
+    .love-quote {
+        width: 100%;
+
+        position: static;
+        transform: none;
+
+        opacity: 1;
+        visibility: visible;
+
+        padding: 0 5px 25px;
+    }
+
+    /* 기본 상태에서 명언과 빈 공간 숨기기 */
+
+    .love-quote {
+        width: 100%;
+
+        position: static;
+        transform: none;
+
+        display: none;
+        opacity: 0;
+        visibility: hidden;
+
+        padding: 0 5px 25px;
+    }
+
+
+    /* 첫 번째 이미지 호버 */
+
+    .love-card1:hover~.love-quotes .love-quote1 {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+    }
+
+
+    /* 두 번째 이미지 호버 */
+
+    .love-card2:hover~.love-quotes .love-quote2 {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+    }
+
+
+    /* 세 번째 이미지 호버 */
+
+    .love-card3:hover~.love-quotes .love-quote3 {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+    }
+
+
+    /* 첫 번째 이미지와 명언 */
+
+    .love-card1 {
+        grid-row: 1;
+    }
+
+    .love-quote1 {
+        grid-row: 2;
+    }
+
+
+    /* 두 번째 이미지와 명언 */
+
+    .love-card2 {
+        grid-row: 3;
+    }
+
+    .love-quote2 {
+        grid-row: 4;
+    }
+
+
+    /* 세 번째 이미지와 명언 */
+
+    .love-card3 {
+        grid-row: 5;
+    }
+
+    .love-quote3 {
+        grid-row: 6;
+    }
+
+
+    /* 명언 제목 */
+
+    .love-quote h5 {
+        font-size: 19px;
+        line-height: 1.5;
+
+        margin-bottom: 18px;
+    }
+
+
+    /* 명언 본문 */
+
+    .love-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* 명언 출처 */
+
+    .love-source {
+        font-size: 11px;
+        margin-top: 15px;
+    }
+
+
+
+    /* ============================== */
+    /* 일곱 번째 페이지 : 오늘의 실험 */
+    /* ============================== */
+
+
+    .experiment {
+        min-height: auto;
+        padding: 70px 6% 80px;
+    }
+
+
+    /* 상단 제목 */
+
+    .experiment-heading {
+        gap: 8px;
+    }
+
+    .experiment-heading h4 {
+        font-size: 26px;
+        margin: 0 5px;
+
+        white-space: nowrap;
+    }
+
+
+    /* 제목 양쪽 가로선과 별 */
+
+    .experiment-line {
+        width: 35px;
+        height: 1px;
+    }
+
+    .experiment-star {
+        font-size: 22px;
+    }
+
+
+    /* 상단 설명 */
+
+    .experiment-subtitle {
+        font-size: 14px;
+        margin-top: 20px;
+    }
+
+
+    /* 전체 내용 배치 */
+
+    .experiment-content {
+        width: 100%;
+        margin-top: 15px;
+
+        flex-direction: column;
+        gap: 25px;
+    }
+
+
+    /* 중앙 뇌 이미지 */
+
+    .experiment-brain {
+        width: 85%;
+        max-width: 320px;
+        height: 220px;
+        aspect-ratio: auto;
+
+        transform: scale(1.1);
+
+        order: -1;
+    }
+
+    /* 양쪽 설명 영역 */
+
+    .experiment-left,
+    .experiment-right {
+        width: 100%;
+        gap: 50px;
+    }
+
+
+    /* 개별 설명 박스 */
+
+    .experiment-card {
+        min-height: 180px;
+        padding: 35px 22px 25px;
+
+        border-radius: 20px;
+    }
+
+
+    /* 설명 박스 위 소제목 */
+
+    .experiment-card h5 {
+        width: 55%;
+        height: 42px;
+
+        font-size: 18px;
+    }
+
+
+    /* 설명 박스 내부 본문 */
+
+    .experiment-card p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+
+    /* ============================== */
+    /* 마지막 페이지 : Footer */
+    /* ============================== */
+
+
+    .footer {
+        width: 100%;
+    }
+
+
+    /* 상단 로고 영역 */
+
+    .footer-logo {
+        height: 110px;
+        gap: 4px;
+    }
+
+    .footer-logo h1 {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    .footer-logo h2 {
+        font-size: 16px;
+    }
+
+
+    /* 하단 제작 정보 영역 */
+
+    .footer-info {
+        min-height: auto;
+        padding: 35px 6%;
+
+        gap: 20px;
+    }
+
+
+    /* 제작 정보 세로 배치 */
+
+    .footer-row {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 8px;
+    }
+
+    .footer-info p {
+        font-size: 12px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+}
