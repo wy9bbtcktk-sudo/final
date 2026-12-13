@@ -1,0 +1,1082 @@
+/* 상단 헤더 */
+
+.header {
+    width: 100%;
+    height: 160px;
+    padding: 0 2.5% 0 3.3%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+}
+
+
+/* 중앙 로고 위치 */
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    text-align: center;
+}
+
+
+/* 오른쪽 상단 메뉴 위치 */
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+
+/* 첫 번째 메인 화면 */
+
+.hero {
+    width: 100%;
+    min-height: calc(100vh - 160px);
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 60px 10.6% 130px 11.5%;
+}
+
+
+/* 왼쪽 제목과 설명 위치 */
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+/* 오른쪽 숫자 메뉴 위치 */
+
+.number-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 26px;
+}
+
+
+/* 개별 숫자 메뉴 배치 */
+
+.number-item {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+/* 두 번째 페이지 전체 */
+
+.profile {
+    width: 100%;
+    min-height: 100vh;
+    padding: 70px 3% 100px 10%;
+}
+
+
+/* 상단 제목 영역 */
+
+.profile-header {
+    text-align: center;
+}
+
+
+/* 기본 정보 배치 */
+
+.profile-info {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 50px;
+}
+
+
+/* 이미지와 소개 박스 배치 */
+
+.profile-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5%;
+    margin-top: 80px;
+}
+
+
+/* 프로필 이미지 전체 영역 */
+
+.profile-image {
+    width: 40%;
+    height: 720px;
+    position: relative;
+    flex-shrink: 0;
+    isolation: isolate;
+    top: -120px;
+}
+
+
+/* 보라색 배경 원 */
+
+.profile-circle {
+    width: 84%;
+    aspect-ratio: 1 / 1;
+
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 1;
+}
+
+
+/* 궤도 인물 사진 */
+
+.profile-person {
+    width: 84%;
+    height: 85%;
+
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 3;
+}
+
+
+/* 흰색 궤도 선 공통 */
+
+.orbit {
+    width: 105%;
+    height: 180px;
+
+    position: absolute;
+    left: 50%;
+}
+
+
+/* 인물 뒤쪽 궤도 */
+
+.orbit-back {
+    z-index: 2;
+}
+
+
+/* 인물 앞쪽 궤도 */
+
+.orbit-front {
+    z-index: 4;
+}
+
+
+/* 첫 번째 궤도 */
+
+.orbit1 {
+    top: 60%;
+    transform: translateX(-50%) rotate(-18deg);
+}
+
+
+/* 두 번째 궤도 */
+
+.orbit2 {
+    top: 64%;
+    transform: translateX(-50%) rotate(28deg);
+}
+
+
+/* 궤도 위의 작은 원 */
+
+.orbit-dot {
+    width: 12px;
+    height: 12px;
+    position: absolute;
+}
+
+
+/* 작은 원 개별 위치 */
+
+.dot1 {
+    top: 50%;
+    right: -6px;
+}
+
+.dot2 {
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.dot3 {
+    top: 50%;
+    left: -6px;
+}
+
+.dot4 {
+    bottom: -6px;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+
+/* 오른쪽 소개 영역 */
+
+.profile-description {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+/* 소개 박스 */
+
+.profile-card {
+    width: 100%;
+    min-height: 155px;
+    padding: 28px 35px;
+}
+
+
+/* SNS 버튼 배치 */
+
+.sns-menu {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 25px;
+}
+
+
+/* SNS 버튼 크기 */
+
+.sns-button {
+    width: 26%;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 세 번째 페이지 전체 */
+
+.saying {
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px 0 120px;
+}
+
+
+/* 상단 우주 배너 */
+
+.saying-banner {
+    width: 80%;
+    height: 150px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* 제목과 카드 전체 배치 */
+
+.saying-content {
+    width: 94%;
+    margin: 140px auto 0;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 3%;
+}
+
+
+/* 왼쪽 제목 영역 */
+
+.saying-title {
+    width: 14%;
+    position: relative;
+    padding-left: 18px;
+    padding-bottom: 30px;
+    flex-shrink: 0;
+}
+
+
+/* 왼쪽 세로선 */
+
+.saying-line {
+    width: 1.5px;
+    height: 100%;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+/* 왼쪽 별 모양 */
+
+.saying-star {
+    position: absolute;
+    top: 190px;
+    left: -12px;
+}
+
+
+/* 왼쪽 제목과 설명 간격 */
+
+.saying-text {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+
+/* 오른쪽 카드 2x2 배치 */
+
+.saying-grid {
+    width: 80%;
+    min-width: 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    column-gap: 65px;
+    row-gap: 85px;
+}
+
+
+/* 개별 카드 크기 */
+
+.saying-card {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    min-height: 350px;
+
+    position: relative;
+}
+
+
+/* 기본 화면과 호버 화면 겹치기 */
+
+.saying-front,
+.saying-back {
+    width: 100%;
+    height: 100%;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 30px 38px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+
+/* 오른쪽 하단 화살표 */
+
+.saying-arrow {
+    width: 40px;
+    height: 40px;
+
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* 호버 화면 내부 배치 */
+
+.saying-back {
+    padding: 30px 38px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* 명언 제목 박스 */
+
+.quote-title {
+    width: 100%;
+    min-height: 96px;
+    padding: 15px 10px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+
+/* 출처 위치 */
+
+.quote-source {
+    margin-top: auto;
+}
+
+/* 네 번째 페이지 전체 영역 */
+
+.time-saying {
+    width: 100%;
+    min-height: 100vh;
+    padding: 110px 0 150px;
+
+    box-sizing: border-box;
+    position: relative;
+    overflow-x: clip;
+
+}
+
+
+/* 상단 제목 영역 */
+
+.time-header {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+/* 제목, 가로선, 별 배치 */
+
+.time-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+}
+
+
+/* 상단 제목 양쪽 여백 */
+
+.time-title h4 {
+    margin: 0 25px;
+    white-space: nowrap;
+}
+
+
+/* 상단 가로선 크기 */
+
+.time-line {
+    width: 150px;
+    height: 1.5px;
+}
+
+
+/* 상단 설명 위치 */
+
+.time-subtitle {
+    margin: 0;
+    text-align: center;
+}
+
+
+/* 세 개의 명언 전체 배치 */
+
+.time-content {
+    width: 70%;
+    margin-top: 140px;
+    margin-left: 4.3%;
+
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+
+    gap: 28px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* 개별 명언 영역 */
+
+.time-card {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* 명언 제목 위치 */
+
+.time-quote {
+    width: 100%;
+    height: 60px;
+
+    margin: 0;
+}
+
+
+/* 모래시계 SVG 크기 및 위치 */
+
+.hourglass {
+    width: 65px;
+    height: 60px;
+
+    margin-top: 45px;
+    margin-bottom: 50px;
+
+    object-fit: contain;
+}
+
+
+/* 명언 본문 위치 */
+
+.time-text {
+    width: 100%;
+    margin: 0;
+}
+
+
+/* 출처 위치 */
+
+.time-source {
+    margin-top: auto;
+    padding-top: 25px;
+    margin-bottom: 0;
+}
+
+
+/* 명언 사이 세로 구분선 */
+
+.time-divider {
+    width: 1.5px;
+    flex-shrink: 0;
+}
+
+
+
+/* 오른쪽 시계 이미지 크기 및 위치 */
+
+.time-clock {
+    width: 1100px;
+    height: 1100px;
+
+    position: absolute;
+    top: 58%;
+    right: -550px;
+
+    transform: translateY(-50%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* 다섯 번째 페이지 전체 */
+
+.space {
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 3.5% 120px;
+
+    position: relative;
+    box-sizing: border-box;
+}
+
+
+/* 상단 제목 전체 영역 */
+
+.space-header {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* 제목, 가로선, 별 배치 */
+
+.space-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/* 제목 옆 가로선 */
+
+.space-title-line {
+    width: 175px;
+    height: 1.5px;
+}
+
+
+/* 상단 설명 위치 */
+
+.space-subtitle {
+    margin-top: 30px;
+}
+
+
+/* 왼쪽 달 이미지 위치 */
+
+.space-moon {
+    width: 550px;
+    height: 990px;
+
+    position: absolute;
+    top: 60%;
+    left: 0;
+
+    transform: translateY(-50%) scaleX(-1);
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* 오른쪽 명언 전체 영역 */
+
+.space-content {
+    width: 72%;
+    margin-left: auto;
+    margin-top: 160px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* 개별 명언 배치 */
+
+.space-item {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+
+/* 두 번째 명언 오른쪽으로 이동 */
+
+.space-item2 {
+    width: calc(100% - 95px);
+    margin-left: 95px;
+}
+
+
+/* 원형 숫자 크기 */
+
+.space-number {
+    width: 76px;
+    height: 76px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+
+/* 숫자와 글씨 사이 연결선 */
+
+.space-line {
+    width: 60px;
+    height: 1.5px;
+
+    flex-shrink: 0;
+}
+
+
+/* 명언 글씨 전체 영역 */
+
+.space-text {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* 명언 제목과 본문 간격 */
+
+.space-text h5 {
+    margin: 0 0 35px;
+}
+
+
+/* 명언 본문 */
+
+.space-description {
+    margin: 0;
+}
+
+
+/* 출처 위치 */
+
+.space-source {
+    margin: 12px 0 0;
+}
+
+/* 여섯 번째 페이지 전체 */
+
+.love {
+    width: 100%;
+    min-height: 100vh;
+    padding: 90px 0 100px;
+    box-sizing: border-box;
+}
+
+
+/* 상단 제목 영역 */
+
+.love-header {
+    text-align: center;
+}
+
+
+/* 제목, 별, 가로선 배치 */
+
+.love-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+/* 제목 양쪽 가로선 */
+
+.love-line {
+    width: 150px;
+    height: 1.5px;
+}
+
+
+/* 제목과 가로선 사이 간격 */
+
+.love-heading h4 {
+    margin: 0 25px;
+}
+
+
+/* 상단 설명 위치 */
+
+.love-subtitle {
+    margin-top: 25px;
+}
+
+
+/* 카드와 명언 전체 영역 */
+
+.love-content {
+    width: 94%;
+    margin: 85px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 18px;
+}
+
+
+/* 개별 이미지 카드 */
+
+.love-card {
+    width: 100%;
+    aspect-ratio: 1.83 / 1;
+
+    position: relative;
+    box-sizing: border-box;
+}
+
+
+/* 카드 오른쪽 하단 숫자 */
+
+.love-number {
+    width: 74px;
+    height: 44px;
+
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* 하단 명언 전체 영역 */
+
+.love-quotes {
+    grid-column: 1 / -1;
+
+    width: 100%;
+    min-height: 240px;
+    margin-top: 85px;
+
+    position: relative;
+}
+
+
+/* 개별 명언 위치 */
+
+.love-quote {
+    width: 55%;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+
+/* 명언 제목 위치 */
+
+.love-quote h5 {
+    margin: 0 0 35px;
+}
+
+
+/* 명언 본문 위치 */
+
+.love-description {
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+/* 명언 출처 위치 */
+
+.love-source {
+    margin-top: 20px;
+}
+
+/* 일곱 번째 페이지 전체 */
+
+.experiment {
+    width: 100%;
+    min-height: 100vh;
+    padding: 65px 6.5% 100px;
+
+    box-sizing: border-box;
+}
+
+
+/* 상단 제목 영역 */
+
+.experiment-header {
+    text-align: center;
+}
+
+
+/* 제목, 가로선, 별 배치 */
+
+.experiment-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+}
+
+
+/* 제목 양쪽 여백 */
+
+.experiment-heading h4 {
+    margin: 0 25px;
+}
+
+
+/* 제목 양쪽 가로선 */
+
+.experiment-line {
+    width: 150px;
+    height: 1.5px;
+}
+
+
+/* 상단 설명 위치 */
+
+.experiment-subtitle {
+    margin-top: 25px;
+}
+
+
+/* 전체 내용 배치 */
+
+.experiment-content {
+    width: 100%;
+    margin-top: 110px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* 왼쪽과 오른쪽 설명 영역 */
+
+.experiment-left,
+.experiment-right {
+    width: 27.5%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 190px;
+}
+
+
+/* 개별 설명 박스 */
+
+.experiment-card {
+    width: 100%;
+    min-height: 250px;
+    padding: 45px 28px 25px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+}
+
+
+/* 설명 박스 위의 소제목 */
+
+.experiment-card h5 {
+    width: 57%;
+    height: 54px;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0;
+}
+
+
+/* 설명 박스 내부 본문 */
+
+.experiment-card p {
+    width: 100%;
+    margin: 0;
+
+    text-align: center;
+}
+
+
+/* 중앙 뇌 이미지 */
+
+.experiment-brain {
+    width: 33%;
+    aspect-ratio: 1 / 1;
+
+    flex-shrink: 0;
+    transform: scale(2);
+}
+
+/* 마지막 페이지 전체 */
+
+.footer {
+    width: 100%;
+}
+
+
+/* 상단 로고 영역 */
+
+.footer-logo {
+    width: 100%;
+    height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 4px;
+}
+
+
+/* 로고 기본 여백 제거 */
+
+.footer-logo h1,
+.footer-logo h2 {
+    margin: 0;
+}
+
+
+/* 하단 제작 정보 영역 */
+
+.footer-info {
+    width: 100%;
+    min-height: 250px;
+
+    padding: 65px 3.2%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 22px;
+
+    box-sizing: border-box;
+}
+
+
+/* 제작 정보 가로 배치 */
+
+.footer-row {
+    display: flex;
+    align-items: center;
+
+    gap: 22px;
+}
+
+
+/* 제작 정보 기본 여백 제거 */
+
+.footer-info p {
+    margin: 0;
+}
